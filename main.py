@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Write the alarm clock's one-line excuse to /output/entry.txt."""
+"""Write the alarm clock's one-line excuse to /output/entry.txt.
+
+The clock did ring — it just respected the user's five-more-minutes
+delusion. One line, in the clock's own voice, punch landing last.
+"""
 
 import os
 
 ENTRY = (
-    "I meant to ring at 7, but my snooze button unionized after you "
-    "threw me yesterday; we're on strike until you apologize and "
-    "replace my dead battery."
+    "I did ring at 7. You slapped me silent, mumbled 'five more "
+    "minutes,' and I respected that level of delusion."
 )
 
 
